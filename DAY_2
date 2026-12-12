@@ -1,0 +1,153 @@
+USING ESCAPE SEQUENCE
+class Main{
+    public static void main(String[] args){
+        System.out.println("NGP \"CS\" batch ");
+    }
+}
+ 
+2.UNIT DIGIT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        System.out.println(a%10);
+    }
+}
+
+3.PRINT FLOAT VALUE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.println(a);
+    }
+}
+
+4.PRINT FLOAT VALUE(TWO VALUE AFTER DECIMAL VALUE)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.printf("%.2f",a);
+    }
+}
+
+5.PRINT CHARACTER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char ch=sc.next().charAt(0);
+        System.out.println(ch);
+    }
+}
+
+6.CHECKING WHETHER THE GIVEN INPUT IS ZERO OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a==0)
+        System.out.print("Equal");
+        else
+        System.out.print("Not Equal");
+    }
+}
+
+7.GREATEST OF TWO NUMBERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int b = sc.nextInt();
+        if(a > b)
+        System.out.print(a+" is greater ");
+        else
+        System.out.print(b+" is greater ");
+    }
+}
+
+8.CHECKING WHETHER A NUMBER IS POSITIVE NEGATIVE OR ZERO
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a > 0)
+        System.out.print("Positive");
+        else if(a<0)
+        System.out.print("Negative");
+        else
+        System.out.print("Zero");
+    }
+}
+
+9.CHECK THE GIVEN NUMBER IS DIVISIBLE BY 3 OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a % 3 == 0)
+        System.out.print("DIVISIBLE BY 3");
+        else
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
+    }
+}
+
+10.CHECK DIVISIBLE BY 5 AND 3 OR NOT
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int a = sc.nextInt();
+if(a%3==0 && a%5 !=0 )
+    System.out.print("HiHello");
+else if(a%5==0 )
+    System.out.print("Hello");
+else if(a%3==0 )
+    System.out.print("Hi");
+}
+}
+
+11.LEAP YEAR
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int a = sc.nextInt();
+if((a%4==0 && a%100 != 0) || (a%400 ==0) )
+    System.out.print("Leap year");
+else
+    System.out.print("Not a leap year");
+}
+}
+
+12.ELECTRICITY BILL CALCULATOR
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int a = sc.nextInt();
+int charge = 0;
+if(a <= 100 ){
+   charge = a*10;
+}
+else if( a <= 200)
+    charge=(100*10)+((a-100)*15);
+
+else if( a <= 300)
+    charge = (100*10)+ (100*15)+((a-200)*20);
+else
+    charge = 1000+2000+1500+((a-300)*25);
+System.out.print(charge);
+}    
+}

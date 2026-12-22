@@ -19,6 +19,8 @@ System.out.println(hs.addAll(hs2));
 hs.retainAll(hs2);
 System.out.println(hs2);
 Iterator<Integer> it = hs.iterator();
+while(it.hashNext()){
+System.out.println(it.Next());}
 
 
 
@@ -35,6 +37,9 @@ false
 [20, 30]
 false
 [20, 30]
+20
+30
+
 
 
 

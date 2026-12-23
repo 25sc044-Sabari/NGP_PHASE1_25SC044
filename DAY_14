@@ -98,3 +98,20 @@ class Main
         System.out.print(power(b,p));
     }
 }
+7.COUNT THE NUMBER OF DIGIT
+import java.util.*;
+class Main
+{ static long count(long n){
+     if(n==0){
+        return 0;
+     
+     
+    }
+    return 1+count(n/10);}
+    
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        long n=sc.nextLong();
+        System.out.println(count(n));
+    }
+}
